@@ -1,0 +1,7 @@
+pymupdf
+pytesseract
+pillow
+numpy
+sentence-transformers
+chromadb
+rank-bm25
