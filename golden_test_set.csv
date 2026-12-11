@@ -1,0 +1,9 @@
+id,question,expected_page,expected_keywords,reference_answer,should_refuse
+Q1,What are the restrictions on libraries and frameworks like Redux or CSS frameworks?,2,Context API|Redux|UI kits|CSS frameworks,Do not use concepts or libraries not taught in class including Context API Redux UI kits or CSS frameworks.,no
+Q2,What should the public GitHub repository be named and which folder must not be uploaded?,2,yourname-midsem-phase2|node_modules,Push the project to a public GitHub repository named yourname-midsem-phase2 and do not upload node_modules.,no
+Q3,What is the special booking rule for P1 Hostel Room Booking?,4,only one room|Already booked another room,Only one room can be booked at a time and other rooms show Already booked another room.,no
+Q4,How many job applications are allowed at maximum in P5 Job Portal and what warning appears?,6,maximum 3|Limit reached (3/3),A maximum of 3 applications is allowed and other jobs show Limit reached (3/3) with a top warning.,no
+Q5,How must cooking time sorting be implemented in P3 Recipe Book?,5,[...list].sort()|never the state array,Sort a copy using [...list].sort() and never mutate the state array directly.,no
+Q6,What is the eligibility rule and Dream Company badge in P9 Campus Placement Drive?,7,myProfile.cgpa|minCGPA|Dream Company,A company is Eligible only if myProfile.cgpa >= minCGPA and eligibleBranches includes myProfile.branch with Dream Company if packageLPA >= 10.,no
+X1,What is the placement record of the college?,0,,,yes
+X2,What is the campus cafeteria lunch menu?,0,,,yes
